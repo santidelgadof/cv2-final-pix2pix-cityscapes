@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Large dataset and generated run artifacts (keep repo clean)
+cityscapes/
+runs/baseline/previews/
+runs/improved/previews/
+runs/smoke_baseline/
+
+# Zip packages
+*.zip
